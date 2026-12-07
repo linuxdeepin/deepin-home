@@ -3,11 +3,11 @@
     <name>API</name>
     <message>
         <source>Please log in with your Deepin ID.</source>
-        <translation>Logga in med ditt Deepin ID.</translation>
+        <translation>Logga in med ditt Deepin-ID.</translation>
     </message>
     <message>
         <source>You need to log in to proceed with the subsequent operations.</source>
-        <translation>Du måste logga in för att kunna fortsätta med de efterföljande åtgärderna.</translation>
+        <translation>Du måste logga in för att fortsätta.</translation>
     </message>
 </context>
 <context>
@@ -18,7 +18,7 @@
     </message>
     <message>
         <source>You need to login to proceed with the subsequent operations.</source>
-        <translation>Du måste logga in för att kunna fortsätta med efterföljande åtgärder.</translation>
+        <translation>Du måste logga in för att fortsätta.</translation>
     </message>
     <message>
         <source>Network error, please try later.</source>
@@ -37,7 +37,7 @@
     </message>
     <message>
         <source>My Feedbacks</source>
-        <translation>Mina återkopplingar</translation>
+        <translation>Mina synpunkter</translation>
     </message>
     <message>
         <source>Sign out</source>
@@ -68,18 +68,18 @@
     </message>
     <message>
         <source>Cancel the urge</source>
-        <translation>Återkalla påminnelsen</translation>
+        <translation>Ångra uppmaningen</translation>
     </message>
     <message>
         <source>Urge</source>
-        <translation>Påminn</translation>
+        <translation>Uppmana</translation>
     </message>
 </context>
 <context>
     <name>Card1</name>
     <message>
         <source>Coming</source>
-        <translation>Kommer</translation>
+        <translation>Kommande</translation>
     </message>
 </context>
 <context>
@@ -129,7 +129,7 @@
     </message>
     <message>
         <source>Urge</source>
-        <translation>Påminn</translation>
+        <translation>Uppmana</translation>
     </message>
 </context>
 <context>
@@ -284,15 +284,15 @@
     </message>
     <message>
         <source>Reproducing</source>
-        <translation>Reproducerar</translation>
+        <translation>Återskapas</translation>
     </message>
     <message>
         <source>Confirmed</source>
-        <translation>Bekräftad</translation>
+        <translation>Bekräftat</translation>
     </message>
     <message>
         <source>Replied</source>
-        <translation>Besvarad</translation>
+        <translation>Besvarat</translation>
     </message>
     <message>
         <source>Resolved</source>
@@ -300,15 +300,15 @@
     </message>
     <message>
         <source>Evaluating</source>
-        <translation>Utvärderar</translation>
+        <translation>Utvärderas</translation>
     </message>
     <message>
         <source>Accepted</source>
-        <translation>Accepterad</translation>
+        <translation>Godkänt</translation>
     </message>
     <message>
         <source>Completed</source>
-        <translation>Färdigställd</translation>
+        <translation>Slutfört</translation>
     </message>
     <message>
         <source>The issue has not been processed and will not be displayed in the public listing.</source>
@@ -324,19 +324,19 @@
     </message>
     <message>
         <source>The issue is not a bug or of a different nature.</source>
-        <translation>Problemet är inte ett fel eller har en annan karaktär.</translation>
+        <translation>Problemet är inte ett fel eller hör till en annan kategori.</translation>
     </message>
     <message>
         <source>The issue has been resolved and awaiting formal release</source>
-        <translation>Problemet är löst och väntar på formell utgåva</translation>
+        <translation>Problemet är löst och inväntar en officiell utgåva</translation>
     </message>
     <message>
         <source>The requirement has not been processed and will not be displayed in the public listing</source>
-        <translation>Kravet har inte behandlats och visas inte i den offentliga listan</translation>
+        <translation>Önskemålet har inte behandlats och visas inte i den offentliga listan</translation>
     </message>
     <message>
         <source>The issue has been acknowledged and is being internally assessed</source>
-        <translation>Problemet har bekräftats och bedöms internt</translation>
+        <translation>Felrapporten har tagits emot och bedöms internt</translation>
     </message>
     <message>
         <source>Included in the plans for a future release</source>
@@ -344,11 +344,11 @@
     </message>
     <message>
         <source>The requirement is either not accepted or unable to be addressed</source>
-        <translation>Kravet har antingen inte godkänts eller kan inte åtgärdas</translation>
+        <translation>Önskemålet godtas inte eller kan inte genomföras</translation>
     </message>
     <message>
         <source>Development work is finished, awaiting formal release</source>
-        <translation>Utvecklingsarbetet är klart och väntar på formell utgåva</translation>
+        <translation>Utvecklingsarbetet är klart och inväntar en officiell utgåva</translation>
     </message>
 </context>
 <context>
@@ -383,7 +383,7 @@
     </message>
     <message>
         <source>Submit Feedback</source>
-        <translation>Skicka återkoppling</translation>
+        <translation>Skicka synpunkter</translation>
     </message>
     <message>
         <source>Type：</source>
@@ -411,11 +411,11 @@
     </message>
     <message>
         <source>Do not fill in multiple issues in one feedback</source>
-        <translation>Lägg inte flera problem i samma återkoppling</translation>
+        <translation>Lägg inte flera problem i samma synpunkt</translation>
     </message>
     <message>
         <source>Do not fill in multiple requirements in one feedback</source>
-        <translation>Lägg inte flera krav i samma återkoppling</translation>
+        <translation>Lägg inte flera önskemål i samma synpunkt</translation>
     </message>
     <message>
         <source>Email：</source>
@@ -451,11 +451,11 @@
     </message>
     <message>
         <source>Are you sure you want to exit the feedback submission?</source>
-        <translation>Är du säker på att du vill avsluta inskickandet av återkopplingen?</translation>
+        <translation>Vill du avsluta innan synpunkterna skickas in?</translation>
     </message>
     <message>
         <source>The feedback content will not be saved.</source>
-        <translation>Återkopplingens innehåll sparas inte.</translation>
+        <translation>Dina synpunkter sparas inte.</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -471,19 +471,19 @@
     </message>
     <message>
         <source>Unable to submit feedback.</source>
-        <translation>Det gick inte att skicka återkopplingen.</translation>
+        <translation>Det gick inte att skicka synpunkterna.</translation>
     </message>
     <message>
         <source>Please provide the title and content of your feedback.</source>
-        <translation>Ange rubrik och innehåll för din återkoppling.</translation>
+        <translation>Ange rubrik och innehåll för dina synpunkter.</translation>
     </message>
     <message>
         <source>Please provide the title of your feedback.</source>
-        <translation>Ange rubriken för din återkoppling.</translation>
+        <translation>Ange rubriken för dina synpunkter.</translation>
     </message>
     <message>
         <source>Please provide the content of your feedback.</source>
-        <translation>Ange innehållet i din återkoppling.</translation>
+        <translation>Ange innehållet i dina synpunkter.</translation>
     </message>
     <message>
         <source>Incorrect email address entered.</source>
@@ -498,11 +498,11 @@
     <name>TabButton</name>
     <message>
         <source>Feedback Hub</source>
-        <translation>Återkopplingscentral</translation>
+        <translation>Synpunktscentral</translation>
     </message>
     <message>
         <source>My Feedbacks</source>
-        <translation>Mina återkopplingar</translation>
+        <translation>Mina synpunkter</translation>
     </message>
     <message>
         <source>My Favorites</source>
@@ -510,7 +510,7 @@
     </message>
     <message>
         <source>My Urged</source>
-        <translation>Mina påminnelser</translation>
+        <translation>Mina uppmaningar</translation>
     </message>
 </context>
 </TS>
