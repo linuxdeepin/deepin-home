@@ -60,7 +60,7 @@
     </message>
     <message>
         <source>Unfavorite</source>
-        <translation>Ta bort favorit</translation>
+        <translation>Ta bort från favoriter</translation>
     </message>
     <message>
         <source>Favorite</source>
@@ -68,11 +68,11 @@
     </message>
     <message>
         <source>Cancel the urge</source>
-        <translation>Ångra uppmaningen</translation>
+        <translation>Sluta gilla</translation>
     </message>
     <message>
         <source>Urge</source>
-        <translation>Uppmana</translation>
+        <translation>Gilla</translation>
     </message>
 </context>
 <context>
@@ -129,7 +129,7 @@
     </message>
     <message>
         <source>Urge</source>
-        <translation>Uppmana</translation>
+        <translation>Gilla</translation>
     </message>
 </context>
 <context>
@@ -510,7 +510,7 @@
     </message>
     <message>
         <source>My Urged</source>
-        <translation>Mina uppmaningar</translation>
+        <translation>Gillade synpunkter</translation>
     </message>
 </context>
 </TS>
