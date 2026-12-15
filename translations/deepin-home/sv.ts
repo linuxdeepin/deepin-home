@@ -68,7 +68,7 @@
     </message>
     <message>
         <source>Cancel the urge</source>
-        <translation>Sluta gilla</translation>
+        <translation>Ta bort gillande</translation>
     </message>
     <message>
         <source>Urge</source>
@@ -168,7 +168,7 @@
     </message>
     <message>
         <source>Join US</source>
-        <translation>Gå med oss</translation>
+        <translation>Gå med i gemenskapen</translation>
     </message>
     <message>
         <source>Internal Testing</source>
@@ -180,7 +180,7 @@
     </message>
     <message>
         <source>Community News</source>
-        <translation>Gemenskapsnyheter</translation>
+        <translation>Nyheter från gemenskapen</translation>
     </message>
 </context>
 <context>
