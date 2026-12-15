@@ -269,7 +269,7 @@
     </message>
     <message>
         <source>Expired on: %1</source>
-        <translation>Upphör: %1</translation>
+        <translation>Upphör att gälla: %1</translation>
     </message>
     <message>
         <source>Fill In</source>
@@ -316,7 +316,7 @@
     </message>
     <message>
         <source>Currently unable to identify the cause; continuous monitoring and investigation are required.</source>
-        <translation>Orsaken kan för närvarande inte fastställas; fortsatt övervakning och utredning krävs.</translation>
+        <translation>Orsaken kan ännu inte fastställas. Fortsatt övervakning och utredning krävs.</translation>
     </message>
     <message>
         <source>The issue has been reproduced and the root cause has been identified.</source>
@@ -344,7 +344,7 @@
     </message>
     <message>
         <source>The requirement is either not accepted or unable to be addressed</source>
-        <translation>Önskemålet godtas inte eller kan inte genomföras</translation>
+        <translation>Önskemålet har antingen avslagits eller kan inte genomföras.</translation>
     </message>
     <message>
         <source>Development work is finished, awaiting formal release</source>
@@ -411,11 +411,11 @@
     </message>
     <message>
         <source>Do not fill in multiple issues in one feedback</source>
-        <translation>Lägg inte flera problem i samma synpunkt</translation>
+        <translation>Ta bara upp ett problem per synpunkt</translation>
     </message>
     <message>
         <source>Do not fill in multiple requirements in one feedback</source>
-        <translation>Lägg inte flera önskemål i samma synpunkt</translation>
+        <translation>Ta bara upp ett önskemål per synpunkt</translation>
     </message>
     <message>
         <source>Email：</source>
