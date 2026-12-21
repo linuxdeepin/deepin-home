@@ -498,7 +498,7 @@
     <name>TabButton</name>
     <message>
         <source>Feedback Hub</source>
-        <translation>Synpunktscentral</translation>
+        <translation>Återkopplingscentral</translation>
     </message>
     <message>
         <source>My Feedbacks</source>
