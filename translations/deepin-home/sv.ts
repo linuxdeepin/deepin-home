@@ -14,7 +14,7 @@
     <name>APIProxy</name>
     <message>
         <source>You have been making too many requests, Please try again later.</source>
-        <translation>Du har gjort för många förfrågningar. Försök igen senare.</translation>
+        <translation>Du har skickat för många förfrågningar. Försök igen senare.</translation>
     </message>
     <message>
         <source>You need to login to proceed with the subsequent operations.</source>
@@ -411,11 +411,11 @@
     </message>
     <message>
         <source>Do not fill in multiple issues in one feedback</source>
-        <translation>Ta bara upp ett problem per synpunkt</translation>
+        <translation>Ta bara upp ett problem per felrapport</translation>
     </message>
     <message>
         <source>Do not fill in multiple requirements in one feedback</source>
-        <translation>Ta bara upp ett önskemål per synpunkt</translation>
+        <translation>Ta bara upp ett önskemål per rapport</translation>
     </message>
     <message>
         <source>Email：</source>
@@ -498,7 +498,7 @@
     <name>TabButton</name>
     <message>
         <source>Feedback Hub</source>
-        <translation>Återkopplingscentral</translation>
+        <translation>Central för återkoppling</translation>
     </message>
     <message>
         <source>My Feedbacks</source>
@@ -510,7 +510,7 @@
     </message>
     <message>
         <source>My Urged</source>
-        <translation>Gillade synpunkter</translation>
+        <translation>Gillat av mig</translation>
     </message>
 </context>
 </TS>
