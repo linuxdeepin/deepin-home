@@ -68,7 +68,7 @@
     </message>
     <message>
         <source>Cancel the urge</source>
-        <translation>Ta bort gillande</translation>
+        <translation>Sluta gilla</translation>
     </message>
     <message>
         <source>Urge</source>
@@ -510,7 +510,7 @@
     </message>
     <message>
         <source>My Urged</source>
-        <translation>Gillat av mig</translation>
+        <translation>Synpunkter jag gillar</translation>
     </message>
 </context>
 </TS>
