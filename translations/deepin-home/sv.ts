@@ -269,7 +269,7 @@
     </message>
     <message>
         <source>Expired on: %1</source>
-        <translation>Upphör att gälla: %1</translation>
+        <translation>Gick ut: %1</translation>
     </message>
     <message>
         <source>Fill In</source>
@@ -324,7 +324,7 @@
     </message>
     <message>
         <source>The issue is not a bug or of a different nature.</source>
-        <translation>Problemet är inte ett fel eller hör till en annan kategori.</translation>
+        <translation>Problemet är inget fel eller är av en annan typ.</translation>
     </message>
     <message>
         <source>The issue has been resolved and awaiting formal release</source>
@@ -336,7 +336,7 @@
     </message>
     <message>
         <source>The issue has been acknowledged and is being internally assessed</source>
-        <translation>Felrapporten har tagits emot och bedöms internt</translation>
+        <translation>Problemet har bekräftats och bedöms internt</translation>
     </message>
     <message>
         <source>Included in the plans for a future release</source>
@@ -377,7 +377,7 @@
 [Expected Results]: 
 [Actual Results]: </source>
         <translation>[Förutsättningar]: 
-[Steg för att återskapa]: 
+[Steg för att återskapa problemet]: 
 [Förväntat resultat]: 
 [Faktiskt resultat]: </translation>
     </message>
