@@ -247,7 +247,7 @@
     <name>Offline</name>
     <message>
         <source>Network error, please try later</source>
-        <translation>Nätverksfel, försök igen senare</translation>
+        <translation>Nätverksfel. Försök igen senare</translation>
     </message>
     <message>
         <source>Refresh</source>
@@ -288,7 +288,7 @@
     </message>
     <message>
         <source>Confirmed</source>
-        <translation>Bekräftat</translation>
+        <translation>Bekräftad</translation>
     </message>
     <message>
         <source>Replied</source>
@@ -369,7 +369,7 @@
         <source>[Current Status of the Product]: 
 [Desired Product]: </source>
         <translation>[Produktens nuvarande status]: 
-[Önskad produkt]: </translation>
+[Önskat resultat för produkten]: </translation>
     </message>
     <message>
         <source>[Preconditions]: 
