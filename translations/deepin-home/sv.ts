@@ -68,7 +68,7 @@
     </message>
     <message>
         <source>Cancel the urge</source>
-        <translation>Sluta gilla</translation>
+        <translation>Ta bort gillande</translation>
     </message>
     <message>
         <source>Urge</source>
@@ -369,7 +369,7 @@
         <source>[Current Status of the Product]: 
 [Desired Product]: </source>
         <translation>[Produktens nuvarande status]: 
-[Önskat resultat för produkten]: </translation>
+[Önskad status]: </translation>
     </message>
     <message>
         <source>[Preconditions]: 
@@ -451,7 +451,7 @@
     </message>
     <message>
         <source>Are you sure you want to exit the feedback submission?</source>
-        <translation>Vill du avsluta innan synpunkterna skickas in?</translation>
+        <translation>Vill du avsluta utan att skicka in synpunkterna?</translation>
     </message>
     <message>
         <source>The feedback content will not be saved.</source>
