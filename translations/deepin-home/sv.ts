@@ -344,7 +344,7 @@
     </message>
     <message>
         <source>The requirement is either not accepted or unable to be addressed</source>
-        <translation>Önskemålet har antingen avslagits eller kan inte genomföras.</translation>
+        <translation>Begäran har antingen avslagits eller kan inte hanteras</translation>
     </message>
     <message>
         <source>Development work is finished, awaiting formal release</source>
