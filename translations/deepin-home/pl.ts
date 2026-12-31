@@ -3,7 +3,7 @@
     <name>API</name>
     <message>
         <source>Please log in with your Deepin ID.</source>
-        <translation>Zaloguj się za pomocą swojego Deepin ID</translation>
+        <translation>Zaloguj się za pomocą swojego Deepin ID.</translation>
     </message>
     <message>
         <source>You need to log in to proceed with the subsequent operations.</source>
@@ -284,7 +284,7 @@
     </message>
     <message>
         <source>Reproducing</source>
-        <translation>Odtwarzanie</translation>
+        <translation>Odtwarzanie problemu</translation>
     </message>
     <message>
         <source>Confirmed</source>
@@ -328,7 +328,7 @@
     </message>
     <message>
         <source>The issue has been resolved and awaiting formal release</source>
-        <translation>Udało się rozwiązać problem i oczekuje na oficjalne wydanie.</translation>
+        <translation>Problem został rozwiązany i czeka na oficjalne wydanie.</translation>
     </message>
     <message>
         <source>The requirement has not been processed and will not be displayed in the public listing</source>
@@ -336,7 +336,7 @@
     </message>
     <message>
         <source>The issue has been acknowledged and is being internally assessed</source>
-        <translation>Problem został uznany i oczekuje na wewnętrzną analizę.</translation>
+        <translation>Zgłoszenie zostało przyjęte i oczekuje na wewnętrzną analizę.</translation>
     </message>
     <message>
         <source>Included in the plans for a future release</source>
@@ -359,11 +359,11 @@
     </message>
     <message>
         <source>The image file size should be less than 1MB.</source>
-        <translation>Rozmiar pliku obrazu nie może przekraczać 1MB.</translation>
+        <translation>Rozmiar pliku obrazu nie może przekraczać 1 MB.</translation>
     </message>
     <message>
         <source>The image file format is not supported for uploading.</source>
-        <translation>Format obrazu nie jest wspierany do załadowania.</translation>
+        <translation>Ten format obrazu nie jest obsługiwany.</translation>
     </message>
     <message>
         <source>[Current Status of the Product]: 
@@ -407,7 +407,7 @@
     </message>
     <message>
         <source>Content：</source>
-        <translation>Zawartość:</translation>
+        <translation>Treść:</translation>
     </message>
     <message>
         <source>Do not fill in multiple issues in one feedback</source>
@@ -435,7 +435,7 @@
     </message>
     <message>
         <source>Upload &lt;a href=&apos;home://sysinfo&apos;&gt;device information&lt;/a&gt;</source>
-        <translation>Załaduj &lt;a href=&apos;home://sysinfo&apos;&gt;informacje urządzenia&lt;/a&gt;</translation>
+        <translation>Prześlij &lt;a href=&apos;home://sysinfo&apos;&gt;informacje o urządzeniu&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Screenshots：</source>
@@ -455,7 +455,7 @@
     </message>
     <message>
         <source>The feedback content will not be saved.</source>
-        <translation>Zawartość opinii nie zostanie zachowana.</translation>
+        <translation>Treść opinii nie zostanie zachowana.</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -475,15 +475,15 @@
     </message>
     <message>
         <source>Please provide the title and content of your feedback.</source>
-        <translation>Wprowadź tytuł i zawartość opinii.</translation>
+        <translation>Wprowadź tytuł i treść opinii.</translation>
     </message>
     <message>
         <source>Please provide the title of your feedback.</source>
-        <translation>Wprowadź tytuł Twojej opinii.</translation>
+        <translation>Wprowadź tytuł swojej opinii.</translation>
     </message>
     <message>
         <source>Please provide the content of your feedback.</source>
-        <translation>Wprowadź zawartość Twojej opinii.</translation>
+        <translation>Wprowadź treść swojej opinii.</translation>
     </message>
     <message>
         <source>Incorrect email address entered.</source>
